@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "lamindbagent"
-version = "0.3.1"
+version = "0.3.2"
 description = "Read a LaminDB instance's registry with the lamindb library: search and filter artifacts, collections, runs, features and labels, and describe a record with its lineage. Read only; your key goes only to Lamin."
 readme = "README.md"
 license = {text = "Apache-2.0"}
